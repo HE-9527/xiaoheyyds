@@ -1,0 +1,199 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		// {
+		// 	"path": "pages/index/index",
+		// 	"style": {
+		// 		"navigationBarTitleText": "uni-app"
+		// 	}
+		// },
+		{
+			"path": "pages/index/index",
+						"style": {
+							"navigationBarTitleText": "校园动态"
+							}
+		},
+		// {
+		// 	"path" : "pages/tabBar/api/api"
+		// },
+		// {
+		// 	"path" : "pages/component/view/view",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/scroll/scroll",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/swiper/swiper",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/text/text",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/rich-text/rich-text",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/progress/progress",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/button/button",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/radio/radio",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/checkbox/checkbox",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/input/input",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/picker/picker",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/navigator/navigator",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/image/image",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/video/video",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/map/map",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/slider/slider",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/switch/switch",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/textarea/textarea",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// {
+		// 	"path" : "pages/component/form/form",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : ""
+		// 	}
+		// },
+		// 【新增】"发布"页面
+		{
+			"path": "pages/post/post",
+			"style": {
+				"navigationBarTitleText": "发布动态"
+			}
+		},
+		// 【新增】"我的"页面
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		}
+	],
+	"globalStyle": {
+			"navigationBarTextStyle": "black",
+			"navigationBarTitleText": "smartUI",
+			"navigationBarBackgroundColor": "#F8F8F8",
+			"backgroundColor": "#F8F8F8"
+		},
+	"tabBar": {
+			"color": "#7A7E83",
+			"selectedColor": "#007AFF",
+			"borderStyle": "black",
+			"backgroundColor": "#FFFFFF",
+			"list": [
+				{
+					"pagePath": "pages/index/index",
+					"iconPath": "/static/tab_icon/3.png",
+					"selectedIconPath": "/static/tab_icon/5.png",
+					"text": "动态"
+				},
+				{
+					"pagePath": "pages/post/post",
+					"iconPath": "/static/tab_icon/2.png",
+					"selectedIconPath": "static/tab_icon/5.png",
+					"text": "发布"
+				},
+				{
+					"pagePath": "pages/my/my",
+					"iconPath": "/static/tab_icon/4.png",
+					"selectedIconPath": "static/tab_icon/5.png",
+					"text": "我的"
+				}
+			]
+		},
+	"uniIdRouter": {}
+}

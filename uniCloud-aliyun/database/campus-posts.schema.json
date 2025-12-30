@@ -1,0 +1,1 @@
+{"bsonType":"object","required":["content"],"permission":{"read":true,"create":true,"update":true,"delete":true},"properties":{"_id":{"description":"ID"},"content":{"bsonType":"string","description":"动态内容"},"like_count":{"bsonType":"int","description":"点赞数"},"publish_time":{"bsonType":"timestamp","description":"发布时间"},"image_url":{"bsonType":"string","description":"图片地址"}}}
